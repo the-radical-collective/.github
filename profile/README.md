@@ -61,13 +61,9 @@ Imagine building applications by selecting the capabilities you need. Identity. 
 
 Imagine owning your software again, without having to reinvent every underlying technology.
 
-We're building that.
+So far, we've built two pieces you can use together or on their own: one for managing who can do what across your apps, and another for creating and sending email in your own voice. Put them together and you can invite someone to your team, from the first email in their language to the moment they get access, all inside an experience you design.
 
-- **RadCollective Identity** — Own your identity management. Build your own experiences. Decide who can do what across your applications.
-- **RadCollective Email** — Own your communication, your templates and your branding. Choose how your messages reach the world.
-- **.NET Feature Builder Harness** — Exploring how AI agents can understand, compose, implement and verify modular software.
-
-These projects are working software, useful in their own right. They're also experiments in how software itself can be built differently.
+We've also built a workspace where AI agents can assemble these pieces, run them and check that they actually work together. That's where we get to experiment with how we build software, too.
 
 ## AI is changing how we build
 
