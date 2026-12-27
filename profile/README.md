@@ -57,13 +57,11 @@ Our roots are in .NET software engineering. It's where we have the experience to
 
 One of our first adventures is exploring a different way to compose and run .NET software.
 
-Imagine building applications by selecting the capabilities you need. Identity. Email. Persistence. Business functionality. Choosing which implementations power them, how they work together and where they run.
+Imagine choosing the capabilities your application needs, how they work together and where they run.
 
 Imagine owning your software again, without having to reinvent every underlying technology.
 
-So far, we've built two pieces you can use together or on their own: one for managing who can do what across your apps, and another for creating and sending email in your own voice. Put them together and you can invite someone to your team, from the first email in their language to the moment they get access, all inside an experience you design.
-
-We've also built a workspace where AI agents can assemble these pieces, run them and check that they actually work together. That's where we get to experiment with how we build software, too.
+We've built a workspace where AI agents can assemble those capabilities, run them and check that they actually work together. That's where we get to experiment with how we build software, too.
 
 ## AI is changing how we build
 
