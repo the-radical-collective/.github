@@ -1,30 +1,40 @@
 # Rad Collective
 
-### What if everything we know about building software is up for discussion again?
+### What if the hardest part of building your next application was something you’d already solved?
 
-We grew up in a world of software engineering that took decades to figure out.
+An editor in London invites a writer in Antwerp to join a magazine. The editor works in English. The writer prefers Dutch.
 
-We learned the patterns. We adopted the principles. We earned the certifications. We built teams, architectures, processes and entire organizations around what we understood to be the right way to build software.
+What language should the invitation be in?
 
-And then, almost overnight, the world changed.
+Easy. Dutch.
 
-AI happened.
+Now close the editor’s browser. Let a background process pick up the invitation ten minutes later. Whose language does it know about?
 
-Suddenly, things that took weeks take hours. Things that required entire teams can sometimes be accomplished by one curious person with a laptop and a remarkably well-crafted question.
+We love questions like this. A perfectly ordinary thing someone wants to do takes us straight into how identity, email and language preferences work together. And once we’ve figured it out for the magazine, we have another question.
 
-And yet, here we are, trying to fit this extraordinary new capability into the same structures, processes and assumptions we built for a completely different world.
+**How much of that work can we give to the next team building something entirely different?**
 
-**Why?**
+## Our first playground: .NET
 
-That's where Rad Collective begins.
+Imagine that next team is building a booking system for music schools. A teacher needs to invite a parent. The rules about who can see a child’s schedule belong to the school. The team would probably be delighted to discover that someone else has already worked out how to get an invitation into the right language.
 
-## We're all figuring this out.
+At Rad Collective, we’re experimenting with how to make that expertise travel from one application to the next.
 
-Let's be honest. Nobody really knows where this is going.
+We build reusable .NET features that developers can bring into their own APIs, apps and background jobs. A feature can ask whether someone has permission to act, contribute rules of its own or request an email. The application chooses which capabilities to bring together and which systems to put behind them.
 
-Organizations are balancing enormous opportunities against existing commitments, regulations, investments and fears. New startups promise to reinvent entire industries every other Tuesday. Some succeed spectacularly. Others disappear just as quickly.
+One reason we love open source is the freedom to run those systems ourselves. Take identity. You can run your own identity server and still spend weeks learning how to make it fit the way your organization works. We want the engineers who understand that integration to be able to share their work as running software. And we want the person who runs the music school to be able to manage teachers and families from a screen that makes sense to them.
 
-Meanwhile, those of us who actually love building software are asking some increasingly uncomfortable questions.
+**You should be able to own the software you depend on without becoming an expert in every system underneath it.**
+
+## Where AI comes in
+
+If an AI agent can write an integration in an afternoon, should we ask it to write that integration again tomorrow?
+
+We’ve built a workspace where agents can explore existing features, assemble them and run experiments. We’re learning what they need from us to do that well: clear boundaries, examples they can run and a way to check the result against what a person actually asked for.
+
+That brings us back to the invitation. We can test the language selector, the invitation workflow and the email sender separately. All three can pass while the writer still gets an email in English. So we also want to open the message the background process produced and read it.
+
+That’s one small experiment. We have plenty more questions.
 
 - Why are we still organizing software teams the way we did twenty years ago?
 - What would software architecture look like if we designed it for humans and AI working together from day one?
@@ -50,36 +60,6 @@ So we experiment.
 We build things. We break things. We challenge our own assumptions. We document what works, share what doesn't and occasionally discover something that makes us wonder why we didn't do it this way years ago.
 
 And we have a ridiculous amount of fun doing it.
-
-## Our first playground: .NET
-
-Our roots are in .NET software engineering. It's where we have the experience to recognize established conventions, understand why they exist and experiment with what might replace them.
-
-One of our first adventures is exploring a different way to compose and run .NET software.
-
-Imagine choosing the capabilities your application needs, how they work together and where they run.
-
-Imagine owning your software again, without having to reinvent every underlying technology.
-
-We've built a workspace where AI agents can assemble those capabilities, run them and check that they actually work together. That's where we get to experiment with how we build software, too.
-
-## AI is changing how we build
-
-We're particularly fascinated by agentic programming, AI harnesses and the relationship between human intent and working software.
-
-What happens when the most valuable thing a software engineer contributes is no longer the amount of code they can produce?
-
-What happens when we invest as much thought into the environment in which an AI agent works as we traditionally invested in the code itself?
-
-What happens when an idea can become a working experiment before the meeting about whether to explore it would have finished?
-
-We want to find out.
-
-We still care deeply about craftsmanship, security, reliability and beautiful software. We just think the ways we achieve those things deserve another look.
-
-Including our own approaches.
-
-Especially our own approaches.
 
 ## Come find out with us.
 
